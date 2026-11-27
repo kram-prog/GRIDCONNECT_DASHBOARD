@@ -184,7 +184,7 @@ const colOf=f=>FY_COL[(((f-2023)%FY_COL.length)+FY_COL.length)%FY_COL.length];
 let tabNote='';
 async function discoverTabs(){
  if(!SHEET_ID) throw new Error('Google Sheet ID is not configured.');
- if(!TABS_SCRIPT_URL || TABS_SCRIPT_URL==='https://script.google.com/macros/s/AKfycbyBfUahcn6mYYjldaliwQfMZ3CqEhW1QUHpaBRgSFt9AePyZsQktZ3H-U419PhtE5o9/exec')
+ if(!TABS_SCRIPT_URL || TABS_SCRIPT_URL==='https://script.google.com/macros/s/AKfycbz8SOVmxEYF6zcTJpKGLnd1CrMiJzIyv5jnVGzNXj7SaywGebUk-IOxF_4lm1k7BFaB/exec')
   throw new Error('Deploy the companion Apps Script and paste its Web App URL into TABS_SCRIPT_URL.');
  const currentName=tabs[tabIdx]?.name || DATA_TAB;
  // JSONP avoids browser CORS restrictions when calling a Google Apps Script Web App.
